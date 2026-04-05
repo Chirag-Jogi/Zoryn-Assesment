@@ -97,7 +97,7 @@ async def seed_data():
                     ))
             
             await db.commit()
-            print("Seeding complete! 🚀")
+            print("Seeding complete!")
 
 if __name__ == "__main__":
     asyncio.run(seed_data())
